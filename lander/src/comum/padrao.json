@@ -1,0 +1,126 @@
+{
+  "veiculo": "foguete",
+  "modo2d": true,
+  "gravidade": 1.62,
+  "foguete": {
+    "empuxo": 4,
+    "lateral": 2.5,
+    "estabiliza": 6,
+    "segueCamera": 4,
+    "pesoNave": 50000,
+    "pesoCombustivel": 50000,
+    "consumo": 25,
+    "abastecimento": 500,
+    "anguloLateral": 90,
+    "torque": 0.3,
+    "alturaLaterais": 0
+  },
+  "fisica": {
+    "quique": 0.3,
+    "atrito": 0.6
+  },
+  "camera": {
+    "distancia": 10,
+    "zoomBase": 4,
+    "zoomLonge": 7,
+    "basePerto": 0,
+    "baseLonge": 30,
+    "sensibilidade": 0.0025,
+    "tempoZoom": 1.2
+  },
+  "sol": {
+    "direcao": {
+      "x": -0.6,
+      "y": -1,
+      "z": -0.4
+    },
+    "forca": 2.5,
+    "ambiente": 0.5,
+    "cor": "#fff2d9",
+    "sombraMinima": 1
+  },
+  "corCeu": "#73a6e6",
+  "volume": 0.5,
+  "tamanho": 1,
+  "densidade": 0,
+  "sombra": {
+    "tipo": "suave",
+    "resolucao": 1024,
+    "borrado": 0.1,
+    "intensidade": 1,
+    "distancia": 100
+  },
+  "imagem": {
+    "contraste": 1,
+    "exposicao": 1,
+    "vinheta": 0
+  },
+  "nevoa": {
+    "densidade": 0,
+    "cor": "#c9a38a"
+  },
+  "efeitos": {
+    "fogo": 1,
+    "luz": 20,
+    "brilho": 0.6,
+    "poeira": 1,
+    "alturaPoeira": 6,
+    "corPoeira": "#b8a08a",
+    "sensBaixo": 1,
+    "sensLateral": 1
+  },
+  "chama": {
+    "raio": 0.25,
+    "altura": 1,
+    "cor": "#ff801a",
+    "transparencia": 0.15
+  },
+  "ligar": {
+    "chama": true,
+    "fogo": true,
+    "poeira": true,
+    "nevoa": true,
+    "imagem": true,
+    "sombra": true,
+    "torque": true,
+    "tanque": true,
+    "centro": true,
+    "raioX": false,
+    "riscos": true,
+    "fogoPelaBoca": true,
+    "multi": true,
+    "sombraFalsa": false,
+    "sombraNave": true,
+    "sombraApaga": true,
+    "texturas": true,
+    "ceu": true
+  },
+  "transparenciaNave": 0,
+  "bolinha": {
+    "tamanho": 0.14,
+    "cor": "#ff1a1a",
+    "alpha": 1,
+    "alphaRisco": 1
+  },
+  "espectador": {
+    "x": null,
+    "y": null,
+    "z": null,
+    "fov": 60
+  },
+  "sombraFalsa": {
+    "tamanho": 2.5,
+    "centro": 0.6,
+    "borda": 0,
+    "suavidade": 0.3,
+    "cor": "#000000",
+    "distancia": 30,
+    "crescer": 0.5,
+    "alturaInicio": 0,
+    "curva": 1,
+    "apagaJatos": "baixo",
+    "apagaRaio": 1,
+    "apagaTempo": 0.3,
+    "apagaForca": 1
+  }
+}
